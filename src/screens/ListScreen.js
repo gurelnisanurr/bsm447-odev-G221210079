@@ -3,7 +3,7 @@ import {
   View, Text, FlatList, Image, Pressable, ActivityIndicator, TextInput, ScrollView,
   RefreshControl, StyleSheet,
 } from 'react-native';
-import { loadRecent, addRecent } from '../storage';
+import { loadRecent, addRecent, removeRecent } from '../storage';
 
 const API_URL = 'https://dummyjson.com/products/category/kitchen-accessories';
 
@@ -90,7 +90,15 @@ export default function ListScreen({ navigation }) {
       {recent.length > 0 && (
         <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.chipRow}>
           {recent.map((term) => (
-            <Pressable key={term} style={styles.chip} onPress={() => runSearch(term)}>
+            <Pressable
+              key={term}
+              style={styles.chip}
+              onPress={() => runSearch(term)}
+              onLongPress={async () => {
+                const next = await removeRecent(term);
+                setRecent(next);
+              }}
+            >
               <Text>{term}</Text>
             </Pressable>
           ))}

@@ -26,3 +26,10 @@ export async function addRecent(term) {
   await AsyncStorage.setItem(RECENT_KEY, JSON.stringify(next));
   return next;
 }
+
+export async function removeRecent(term) {
+  const list = await loadRecent();
+  const next = list.filter((t) => t !== term);
+  await AsyncStorage.setItem(RECENT_KEY, JSON.stringify(next));
+  return next;
+}
