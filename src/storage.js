@@ -1,5 +1,8 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
+// Kaydedilen ürünler ve son aramalar cihazda AsyncStorage ile saklanır.
+// Uygulama kapatılsa da bu veriler kaybolmaz.
+
 const KEY = 'kaydedilenler';
 
 export async function loadSaved() {
