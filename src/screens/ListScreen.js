@@ -105,6 +105,8 @@ export default function ListScreen({ navigation }) {
         </ScrollView>
       )}
 
+      <Text style={styles.count}>{filtered.length} ürün</Text>
+
       <FlatList
         data={filtered}
         keyExtractor={(item) => String(item.id)}
@@ -142,4 +144,5 @@ const styles = StyleSheet.create({
   texts: { flex: 1 },
   title: { fontWeight: 'bold' },
   empty: { textAlign: 'center', marginTop: 40 },
+  count: { marginHorizontal: 12, marginBottom: 4, color: '#666' },
 });
