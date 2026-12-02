@@ -2,6 +2,7 @@
 
 ## Öğrenci Bilgileri
 
+- **Öğrenci İsim:** Nisa Nur Gürel
 - **Öğrenci No:** G221210079
 - **Konu:** K03 Online Mağaza
 - **Varyant:** c) Mutfak gereçleri
