@@ -48,7 +48,7 @@ src/screens/SavedScreen.js  Kaydedilenler ekranı
 ## APK
 
 Android APK bağlantısı:
-https://expo.dev/accounts/gurelnisanur/projects/bsm447-odev-G221210079/builds/92f7778a-e3a3-449b-b88a-1800c6afb6bc
+https://expo.dev/accounts/gurelnisanur/projects/bsm447-odev-G221210079/builds/f15c495c-fb93-48d3-820e-52ce07a492fa
 
 ## Ekran Kaydı
 
