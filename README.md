@@ -53,4 +53,4 @@ https://expo.dev/accounts/gurelnisanur/projects/bsm447-odev-G221210079/builds/f1
 ## Ekran Kaydı
 
 Üç ekranı gösteren kısa kayıt:
-[Ekran kaydını izle](https://drive.google.com/file/d/1FaJi2fujjUkh61r0X9BE0hCVleUJIX_D/view?usp=sharing)
+[Ekran kaydını izle](https://drive.google.com/file/d/1XpVD5Oq4fYkfiQVInvNxkorrogrDzYy9/view?usp=sharing)
